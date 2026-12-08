@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"clcoder.pomodoro","name":"Pomodoro","version":"1.0.0","author":"clcoder","description":"Work and break timer","kinds":["bar-widget"],"entryPoints":{"barWidget":"BarWidget.qml"},"barWidget":{"displayName":"Pomodoro","description":"Work and break timer","category":"Tools","allowMultiple":false,"defaultSection":"right"}}
